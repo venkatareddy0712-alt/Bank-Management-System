@@ -1,0 +1,52 @@
+document.addEventListener('DOMContentLoaded', function() {
+    const form = document.getElementById('employeeRegistrationForm');
+    
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        if (!validateRequiredFields(form)) {
+            showError('Please fill in all required fields');
+            return;
+        }
+        
+        const name = document.getElementById('name').value;
+        const email = document.getElementById('email').value;
+        const phone = document.getElementById('phone').value;
+        const address = document.getElementById('address').value;
+        const username = document.getElementById('username').value;
+        const password = document.getElementById('password').value;
+        const confirmPassword = document.getElementById('confirmPassword').value;
+        
+        // Validate email
+        if (!validateEmail(email)) {
+            showError('Please enter a valid email address');
+            return;
+        }
+        
+        // Validate phone
+        if (!validatePhone(phone)) {
+            showError('Please enter a valid phone number (10-15 digits)');
+            return;
+        }
+        
+        // Validate password
+        if (!validatePassword(password)) {
+            showError('Password must be at least 6 characters long');
+            return;
+        }
+        
+        // Validate password match
+        if (password !== confirmPassword) {
+            showError('Passwords do not match');
+            return;
+        }
+        
+        // In a real implementation, this would make an API call to the Java backend
+        showSuccess('Employee registration successful! Please login with your credentials.');
+        
+        // Redirect to login page after 2 seconds
+        setTimeout(() => {
+            window.location.href = 'employee-login.html';
+        }, 2000);
+    });
+});

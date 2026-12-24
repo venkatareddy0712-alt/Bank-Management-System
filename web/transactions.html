@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaction History - Bank Management System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Transaction History</h1>
+            <p>View your account transactions</p>
+        </div>
+        
+        <div class="transactions-container">
+            <table class="transactions-table">
+                <thead>
+                    <tr>
+                        <th>Transaction ID</th>
+                        <th>Type</th>
+                        <th>Amount</th>
+                        <th>Description</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody id="transactionsBody">
+                    <tr>
+                        <td colspan="5">Loading transactions...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <div class="form-actions">
+            <a href="customer-dashboard.html" class="btn btn-secondary">Back to Dashboard</a>
+        </div>
+    </div>
+    
+    <script src="transactions.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Dashboard - Bank Management System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Employee Dashboard</h1>
+            <p>Welcome, Employee</p>
+        </div>
+        
+        <div class="dashboard-info">
+            <div class="info-card">
+                <h3>Employee Information</h3>
+                <div id="employeeInfo">
+                    <p><strong>Name:</strong> <span id="employeeName">Loading...</span></p>
+                    <p><strong>Employee ID:</strong> <span id="employeeId">Loading...</span></p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="dashboard-actions">
+            <h2>Customer Management</h2>
+            <div class="action-buttons">
+                <a href="#" id="searchCustomerBtn" class="action-btn search-btn">
+                    <h3>Search Customer</h3>
+                    <p>Find customer by name</p>
+                </a>
+                
+                <a href="#" id="freezeCustomerBtn" class="action-btn freeze-btn">
+                    <h3>Freeze Customer</h3>
+                    <p>Freeze customer account</p>
+                </a>
+                
+                <a href="#" id="unfreezeCustomerBtn" class="action-btn unfreeze-btn">
+                    <h3>Unfreeze Customer</h3>
+                    <p>Unfreeze customer account</p>
+                </a>
+                
+                <a href="#" id="blockCustomerBtn" class="action-btn block-btn">
+                    <h3>Block Customer</h3>
+                    <p>Block customer account</p>
+                </a>
+                
+                <a href="#" id="logoutBtn" class="action-btn logout-btn">
+                    <h3>Logout</h3>
+                    <p>Sign out of your account</p>
+                </a>
+            </div>
+        </div>
+        
+        <div id="customerSearchResult" class="customer-result" style="display: none;">
+            <h3>Customer Details</h3>
+            <div id="customerDetails"></div>
+        </div>
+    </div>
+    
+    <script src="employee-dashboard.js"></script>
+</body>
+</html>

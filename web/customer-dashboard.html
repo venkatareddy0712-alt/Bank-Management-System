@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Dashboard - Bank Management System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Customer Dashboard</h1>
+            <p>Welcome back!</p>
+        </div>
+        
+        <div class="dashboard-info">
+            <div class="info-card">
+                <h3>Customer Information</h3>
+                <div id="customerInfo">
+                    <p><strong>Name:</strong> <span id="customerName">Loading...</span></p>
+                    <p><strong>Customer ID:</strong> <span id="customerId">Loading...</span></p>
+                    <p><strong>Account Number:</strong> <span id="accountNumber">Loading...</span></p>
+                    <p><strong>Account Type:</strong> <span id="accountType">Loading...</span></p>
+                    <p><strong>Balance:</strong> $<span id="balance">Loading...</span></p>
+                    <p><strong>Status:</strong> <span id="accountStatus">Loading...</span></p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="dashboard-actions">
+            <h2>Account Actions</h2>
+            <div class="action-buttons">
+                <a href="deposit.html" class="action-btn deposit-btn">
+                    <h3>Deposit</h3>
+                    <p>Add money to your account</p>
+                </a>
+                
+                <a href="withdraw.html" class="action-btn withdraw-btn">
+                    <h3>Withdraw</h3>
+                    <p>Withdraw money from your account</p>
+                </a>
+                
+                <a href="transfer.html" class="action-btn transfer-btn">
+                    <h3>Transfer</h3>
+                    <p>Transfer money to another account</p>
+                </a>
+                
+                <a href="transactions.html" class="action-btn transactions-btn">
+                    <h3>Transactions</h3>
+                    <p>View your transaction history</p>
+                </a>
+                
+                <a href="edit-profile.html" class="action-btn profile-btn">
+                    <h3>Edit Profile</h3>
+                    <p>Update your personal information</p>
+                </a>
+                
+                <a href="#" id="logoutBtn" class="action-btn logout-btn">
+                    <h3>Logout</h3>
+                    <p>Sign out of your account</p>
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <script src="customer-dashboard.js"></script>
+</body>
+</html>

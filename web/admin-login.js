@@ -1,0 +1,31 @@
+document.addEventListener('DOMContentLoaded', function() {
+    const form = document.getElementById('adminLoginForm');
+    
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        if (!validateRequiredFields(form)) {
+            showError('Please fill in all required fields');
+            return;
+        }
+        
+        const username = document.getElementById('username').value;
+        const password = document.getElementById('password').value;
+        
+        // In a real implementation, this would authenticate with the Java backend
+        // For this simple implementation, we'll simulate successful login
+        
+        // Store user info in localStorage for demo purposes
+        localStorage.setItem('currentUser', JSON.stringify({
+            username: username,
+            role: 'ADMIN'
+        }));
+        
+        showSuccess('Login successful! Redirecting to dashboard...');
+        
+        // Redirect to dashboard after 1 second
+        setTimeout(() => {
+            window.location.href = 'admin-dashboard.html';
+        }, 1000);
+    });
+});

@@ -1,0 +1,16 @@
+# Compiled Java bytecode and build output
+*.class
+out/
+bin/
+
+# IDE local state
+.idea/workspace.xml
+.idea/shelf/
+.idea/httpRequests/
+.idea/queries/
+.idea/dataSources/
+.idea/dataSources.local.xml
+
+# OS files
+.DS_Store
+Thumbs.db
